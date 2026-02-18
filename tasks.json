@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Buy personal computer",
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Find new job",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Learn something new",
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "Marry",
+    "completed": true
+  },
+  {
+    "id": 5,
+    "title": "Buy a milk",
+    "completed": true
+  }
+]
